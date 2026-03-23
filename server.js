@@ -5,6 +5,7 @@ const path = require("path");
 const ExcelJS = require('exceljs');
 require("dotenv").config()
 const app = express();
+//vai definir sua chave secreta aqui
 const SECRET = process.env.JWT_SECRET;
 const CSV_FILE = "dados.csv";
 
@@ -120,5 +121,5 @@ app.post("/ponto", async (req, res) => {
         res.status(500).json({ mensagem: "Erro interno ao processar." });
     }
 });
-
+//vai colocar sua porta padrão 3000
 app.listen(process.env.PORT, () => console.log("Servidor rodando localhost:${process.env.PORT}"));
