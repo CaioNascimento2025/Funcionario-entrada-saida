@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ponto Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div id="loading-screen" class="card hidden">
+            <div class="loader"></div>
+            <p>Carregando...</p>
+        </div>
+
+        <div id="login-screen" class="card">
+            <h1>Ponto Digital</h1>
+            <p>Insira seus dados para acessar o painel.</p>
+            <input type="text" id="nome" placeholder="Nome completo">
+            <input type="tel" id="telefone" placeholder="Telefone">
+            <button onclick="entrarPainel()">Acessar Painel</button>
+        </div>
+
+        <div id="dashboard-screen" class="card hidden">
+            <div id="icon-status">⏳</div>
+            <h2 id="msg-boas-vindas">Olá!</h2>
+            <div class="status-box">
+                <small>Status Hoje:</small>
+                <h3 id="tipo-ponto">---</h3>
+                <h2 id="hora-ponto">--:--</h2>
+            </div>
+            <button id="btn-acao" onclick="baterPonto()" style="margin-bottom: 15px;">Registrar Ponto</button>
+            <p id="msg-rodape">Tenha um bom trabalho!</p>
+            <button class="btn-sair" onclick="limparSessao()">Sair da Conta</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

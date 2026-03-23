@@ -1,0 +1,14 @@
+:root { --p: #6366f1; --bg: #f8fafc; }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+body { background: var(--bg); display: flex; align-items: center; justify-content: center; height: 100vh; color: #1e293b; }
+.card { background: white; padding: 2.5rem; border-radius: 1.5rem; shadow: 0 10px 15px -3px rgba(0,0,0,0.1); width: 100%; max-width: 380px; text-align: center; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); }
+.hidden { display: none; }
+h1 { margin-bottom: 0.5rem; font-size: 1.5rem; }
+p { color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem; }
+input { width: 100%; padding: 0.75rem; margin-bottom: 1rem; border: 1px solid #e2e8f0; border-radius: 0.5rem; outline: none; }
+input:focus { border-color: var(--p); ring: 2px var(--p); }
+button { width: 100%; padding: 0.75rem; background: var(--p); color: white; border: none; border-radius: 0.5rem; cursor: pointer; font-weight: 600; }
+.status-box { background: #f1f5f9; padding: 1.5rem; border-radius: 1rem; margin: 1.5rem 0; }
+.btn-sair { background: transparent; color: #94a3b8; border: 1px solid #e2e8f0; margin-top: 1rem; }
+.loader { border: 4px solid #f3f3f3; border-top: 4px solid var(--p); border-radius: 50%; width: 30px; height: 30px; animation: spin 1s linear infinite; margin: 0 auto 1rem; }
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
